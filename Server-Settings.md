@@ -31,6 +31,31 @@ How to modify mods settings
 * "sameCharacterForTeam" - Set it to true to force team mates to use same character.
 * "newResultBoard" - Teamwise splitted score screen.
 
+Rest 
+ShowKickVoteStarterName":true,
+    "KickVoteMsgType":"chat",
+    "minAgeToChatInHours":78,
+    "minAgeToJoinInHours":24,
+    "maxWarnCount":2,
+    "WarnCooldownMinutes":30,
+    "maxAccountPerIP":1,
+    "maxPlayersPerDevice":1,
+    "warnMsg":"WARNING !!!",
+    "afterWarnKickMsg":"Enough warnings, Goodbye have a nice day :)",
+    "firstTimeJoinMsg":"Welcome to the server,we r saving all your account details and chats",
+    "regularWelcomeMsg":"Welcome Back",
+    "contributeData": true,
+    "enabletags": true,
+    "enablehptag": true,
+    "enablerank": true,
+    "enablestats": true,
+    "enableHitTexts": true,
+    "enableeffects": true,
+    "enableTop5effects": true,
+    "enableTagAnimation":true
+
+Make sense by setting name only. 🥱
+
 
 
 
