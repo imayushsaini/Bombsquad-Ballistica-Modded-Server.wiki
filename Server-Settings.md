@@ -24,6 +24,13 @@ How to modify mods settings
 * "elPatronPowerups" - enable it if you want to customize powerups(add/remove any powerup), change quantity to 0 of that powerup.
 * "discordbot" - pase you discord bot token when your server channel id for live stats and server logs. You can execute command or chat on server from  discord logs channel.
 * "discordWebHook" - use this if you dont want to use discord bot.This will only put your server logs in discord channel. Use this only when your server specs are very low to handle discord bot. discordwebhook is light weight.
-* 
+* "afk_remover" - kick inactive players from server. Set time in seconds.
+* "allowTeamChat" - Allows team mates to chat privately. Start message with comma to send it to team mates.
+* "allowEndVote" - Allow players to start end vote for map. By typing 'end' in chat.
+* "allowInGameChat" - Allow players to send message inside game as popup message about head. Start message with dot to send popup message.
+* "sameCharacterForTeam" - Set it to true to force team mates to use same character.
+* "newResultBoard" - Teamwise splitted score screen.
+
+
 
 
