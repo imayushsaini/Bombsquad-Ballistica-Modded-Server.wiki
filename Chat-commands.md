@@ -8,7 +8,7 @@ All categories have separate files inside [chat command folder](https://github.c
 
 Lets checkout each command in all 4 categories.
 
-### management commands: 
+### Management Commands: 
 * **/recents** : This command will show recent players joined to the server with there client id and account name. This will list players even if they left the server so that you can execute command on them to get more info about them or doing /ban , /mute.
 * **/info** : This command will show detailed info about player, like its all linked accounts and accounts used from same IP address or same device on this server. (IP address, or device id is not always same for a player. Possible it will list some other players account too.)
 * **/createteam** :  Syntax /createteam <team-name> , This will create one extra team in team mode. Use this multiple times to create infinite number of teams. (Don't use this command in FFA)
@@ -27,7 +27,7 @@ Lets checkout each command in all 4 categories.
 * **/end** : ends current game and skip to next game in playlist.
 * **/mute** : syntax /mute < /client-id> , use just /mute to mute complete server, or use /mute 113 to mute particular player.
 
-Role management system:
+### Role management system:
 Role management helps you manage authorization, which enables you to specify the resources that users in your server are allowed to access. It lets you treat groups of users as a unit by assigning users to roles such as manager, admin, moderator, vip, and so on.
 * **/createrole** : syntax /createrole <role-name> , use this command to create new role. Example /createrole manager.
 * **/addrole** : syntax /addrole <role-name> <client-id>. Example /addrole manager 113, to assign a manager role to client 113.
