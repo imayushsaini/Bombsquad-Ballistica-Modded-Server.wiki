@@ -21,5 +21,23 @@ Lets checkout each command in all 4 categories.
 * **/kickvote** : syntax /kickvote <enable/disable> <all/client-id> , example use /kickvote disable all , to disable kick vote completely on server. use /kickvote enable all to enable kickvote on server. User /kickvote disable 113 to disable kickvote start by 113 client-id player (he cant start kickvote now for anyone).
 * **/maxplayers** : syntax /maxplayers <size of server> , example user /maxplayers 13 to change server size to 13 players.
 * **/playlist** : syntax /playlist <name/code> , example use /playlist 12345 , to set 12345 playlist code for server , or use /playlist coop to change server to coop, or use /playlist smash to change player list to smash. Note: to use player list name like "smash" you need to save playlist code with this name in settings.json.
+* **/ban** : syntax /ban <client-id> , permanently ban player from server.
+* **/kick** : syntax /kick <client-id>, kick player for 5 minutes.
+* **/remove** : syntax /remove <client-id> remove player from game to lobby.
+* **/end** : ends current game and skip to next game in playlist.
+* **/mute** : syntax /mute < /client-id> , use just /mute to mute complete server, or use /mute 113 to mute particular player.
+
+Role management system:
+Role management helps you manage authorization, which enables you to specify the resources that users in your server are allowed to access. It lets you treat groups of users as a unit by assigning users to roles such as manager, admin, moderator, vip, and so on.
+* **/createrole** : syntax /createrole <role-name> , use this command to create new role. Example /createrole manager.
+* **/addrole** : syntax /addrole <role-name> <client-id>. Example /addrole manager 113, to assign a manager role to client 113.
+* **/removerole** : synatx /removerole <role-name> <client-id>. Use this this command to remove role from player. Example /removerole manager 113.
+* **/addcommand or /addcmd**: syntax /addcommand <role-name> <command>. Use this command to authorize a chat command to a role. Example /addcommand manager mute , will add mute command to manager role.
+* **/removecommand or /removecmd** : syntax /removecommand <role-name> <command>. Use this command to remove command from role.
+* **/getroles** : syntax /getroles <client-id> list roles name assigned to player. Example /getroles 113.
+* **/changetag** : syntax /changetag <role-name> <tag> use this command to change tag of role. Example /changetag manager mod.
+* **/customtag** : syntax /customtag <tag> <client-id> use this command to set customtag for a player.
+* **/customeffect** : syntax /customeffect <effect> <client-id> use this to set custom effect for player, Example /customeffect spark 113. Available effects: ice, sweat, scorch, glow, distortion, slime, metal, surrounder,spark.
+
 
 
