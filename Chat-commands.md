@@ -37,7 +37,7 @@ Role management helps you manage authorization, which enables you to specify the
 * **/getroles** : syntax /getroles <client-id> list roles name assigned to player. Example /getroles 113.
 * **/changetag** : syntax /changetag <role-name> <tag> use this command to change tag of role. Example /changetag manager mod.
 * **/customtag** : syntax /customtag <tag> <client-id> use this command to set customtag for a player.
-* **/customeffect** : syntax /customeffect <effect> <client-id> use this to set custom effect for player, Example /customeffect spark 113. Available effects: ice,iceground,sparkground, sweat,sweatground, scorch, glow, shine, distortion, highlightshine, slime, metal, spark, splinter, rainbow, fairydust. You can set multile effects to same player.
+* **/customeffect** : syntax /customeffect <effect> <client-id> use this to set custom effect for player, Example /customeffect spark 113. Available effects: ice,iceground,sparkground, sweat,sweatground, scorch, glow, shine, distortion, highlightshine, slime, metal, spark, splinter, rainbow, fairydust. You can set multiple effects for same player.
 * **/removeeffect** : syntax /removeeffect <client-id> remove all custom effects from player(Except rank special effects).
 * **/removetag** : syntax /removetag <client-id> remove customtag from player. Role tag will still be visible , set customtag as space to hide tag completely example /customtag  113 , here I added 2 space (white space) between /customtag and 113 to set invisible tag.
 
