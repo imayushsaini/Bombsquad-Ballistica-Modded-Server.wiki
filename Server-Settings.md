@@ -22,7 +22,7 @@ How to modify mods settings
 * "custom_characters" - allows players to use custom characters installed in server.
 * "StumbledScoreScreen" - enable it for super cool MVP player score screen.
 * "elPatronPowerups" - enable it if you want to customize powerups(add/remove any powerup), change quantity to 0 of that powerup.
-* "discordbot" - pase you discord bot token when your server channel id for live stats and server logs. You can execute command or chat on server from  discord logs channel.
+* "discordbot" - paste you discord bot token and your server channel id for live stats and server logs. You can execute commands or can chat on server from  discord logs channel.
 * "discordWebHook" - use this if you dont want to use discord bot.This will only put your server logs in discord channel. Use this only when your server specs are very low to handle discord bot. discordwebhook is light weight.
 * "afk_remover" - kick inactive players from server. Set time in seconds.
 * "allowTeamChat" - Allows team mates to chat privately. Start message with comma to send it to team mates.
